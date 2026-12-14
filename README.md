@@ -1,4 +1,6 @@
 # Avaliacao-IV-Iury
-Avaliação 4 da materia de linguagem de programação
+Avaliação 4 da materia de linguagem de 
 
-execute o .exe, ou compile utilizando o comando make no terminal
+Aluno: Iury rezende
+
+compile utilizando o comando make no terminal
